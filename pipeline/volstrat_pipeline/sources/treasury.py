@@ -3,6 +3,12 @@
 Primary source for the 3-month bill (cash yield) and the 10y-2y slope.
 Past years are immutable and fetched once; the current and previous year are
 refreshed each run.
+
+Treasury redesigned the Daily Treasury Rates page on 2026-12-01 and the old
+`daily-treasury-rates.csv/{year}/all?...` export now returns 404. The page reads one
+static CSV per year instead (same columns and date format). Verified 2026-12-02: the
+2025 and 2026 files exist; 1990 returns 404 at this path, so a rebuild from an empty
+cache cannot get the early years here. The committed cache carries them.
 """
 
 from __future__ import annotations
@@ -21,8 +27,7 @@ log = logging.getLogger(__name__)
 
 URL = (
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-    "daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve"
-    "&field_tdr_date_value={y}&page&_format=csv"
+    "daily-treasury-rate-archives/par-yield-curve-rates-{y}.csv"
 )
 FIRST_YEAR = 1990
 CACHE = "treasury_curve.csv"

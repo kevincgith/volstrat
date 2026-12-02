@@ -46,6 +46,7 @@ def check_history_stable(
     columns: list[str],
     *,
     rtol: float = 1e-4,
+    atol: float = 1e-8,
     max_changed_frac: float = 0.01,
     returns: bool = False,
     returns_atol: float = 2e-5,
@@ -58,6 +59,10 @@ def check_history_stable(
     with an absolute tolerance (default 0.2 bp): Yahoo's re-rounded adjusted
     prices move past returns by up to ~3e-6, which a relative tolerance would
     flag for low-volatility assets such as T-bill ETFs.
+
+    `rtol`/`atol` set what counts as a changed level. Series whose history is
+    re-estimated by design (see sources/fred.py) pass `rtol=0` and an `atol` equal to
+    the largest plausible revision.
     """
     if old is None or old.empty:
         return
@@ -77,7 +82,7 @@ def check_history_stable(
         if returns:
             changed = ~np.isclose(a[both], b[both], rtol=0, atol=returns_atol)
         else:
-            changed = ~np.isclose(a[both], b[both], rtol=rtol, atol=1e-8)
+            changed = ~np.isclose(a[both], b[both], rtol=rtol, atol=atol)
         frac = changed.mean()
         if frac > max_changed_frac:
             raise DataGuardError(

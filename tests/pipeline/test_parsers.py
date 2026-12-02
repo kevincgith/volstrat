@@ -75,3 +75,76 @@ def test_cboe_blank_never_overwrites_stored_value(tmp_path, monkeypatch):
     st = cboe_indices.update(tmp_path, cutoff=idx[-1])
     assert read_cache(tmp_path / cboe_indices.CACHE).loc[idx[-1], "VIX"] == 19.03
     assert any("blank" in w for w in st.warnings)
+
+
+def test_treasury_reads_the_yearly_archive_file():
+    # the layout Treasury serves since its 2026-12-01 redesign
+    assert treasury.URL.format(y=2026).endswith(
+        "/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+    )
+    text = (
+        'Date,"1 Mo","1.5 Month","2 Mo","3 Mo","4 Mo","6 Mo","1 Yr","2 Yr","3 Yr","5 Yr",'
+        '"7 Yr","10 Yr","20 Yr","30 Yr"\n'
+        "12/01/2026,4.30,4.32,4.30,4.32,4.41,4.52,4.69,4.84,4.85,4.89,4.96,5.06,5.46,5.41\n"
+        "01/02/2025,4.45,,4.36,4.36,4.31,4.25,4.17,4.25,4.29,4.38,4.47,4.57,4.86,4.79\n"
+    )
+    df = treasury.parse(text)
+    assert list(df.index) == [pd.Timestamp("2025-01-02"), pd.Timestamp("2026-12-01")]
+    row = df.loc["2026-12-01"]
+    assert (row["y3m"], row["y2y"], row["y10y"], row["y30y"]) == (4.32, 4.84, 5.06, 5.41)
+
+
+def _fred_setup(tmp_path, monkeypatch, fresh):
+    """Store a small fred.csv, then run fred.update with `fresh(sid, stored)` as the download."""
+    import numpy as np
+
+    from volstrat_pipeline.storage import read_cache, safe_write
+
+    monkeypatch.delenv("FRED_API_KEY", raising=False)
+    monkeypatch.setattr(fred.time, "sleep", lambda s: None)
+    days = pd.bdate_range("2024-01-01", periods=300)
+    rng = np.random.default_rng(0)
+    stored = pd.DataFrame(
+        {sid: np.round(rng.normal(3.0, 1.0, len(days)), 3) for sid in fred.SERIES}, index=days
+    )
+    safe_write(stored, tmp_path / fred.CACHE)
+    nxt = days[-1] + pd.tseries.offsets.BDay(1)
+
+    def fake_fetch(sid):
+        s = fresh(sid, stored[sid]).iloc[10:].copy()  # the download's window has moved on
+        s.loc[nxt] = 9.0  # one new observation
+        return s
+
+    monkeypatch.setattr(fred, "fetch", fake_fetch)
+    statuses = fred.update(tmp_path, cutoff=nxt)
+    return stored, read_cache(tmp_path / fred.CACHE), {s.name: s for s in statuses}, nxt
+
+
+def test_fred_reestimated_history_is_stored(tmp_path, monkeypatch):
+    # every weekly NFCI/STLFSI4 release moves the whole history a little: the new vintage
+    # is the data, and it must not stop the other series from updating
+    def fresh(sid, s):
+        return s + 0.05 if sid in fred.REESTIMATED else s
+
+    stored, out, st, nxt = _fred_setup(tmp_path, monkeypatch, fresh)
+    assert all(not s.warnings for s in st.values())
+    assert out.index[-1] == nxt and (out.loc[nxt] == 9.0).all()
+    # a re-estimated index is stored as downloaded; a market series keeps what rolled out
+    assert out["NFCI"].dropna().index[0] == stored.index[10]
+    assert ((out["NFCI"].dropna().iloc[:-1] - stored["NFCI"].iloc[10:]).round(6) == 0.05).all()
+    assert (out.loc[stored.index, "DFF"] == stored["DFF"]).all()
+
+
+def test_fred_bad_download_keeps_that_series_only(tmp_path, monkeypatch):
+    # a restated market series, or an index moved by more than any revision, is a bad
+    # download: that series stays as stored, the rest are written
+    def fresh(sid, s):
+        return s * 1.5 if sid == "BAA10Y" else s + 1.0 if sid == "NFCI" else s
+
+    stored, out, st, nxt = _fred_setup(tmp_path, monkeypatch, fresh)
+    for sid in ("BAA10Y", "NFCI"):
+        assert "cache not updated" in st[f"fred:{sid}"].warnings[0]
+        assert pd.isna(out.loc[nxt, sid])
+        assert (out.loc[stored.index, sid] == stored[sid]).all()
+    for sid in ("BAMLH0A0HYM2", "BAMLC0A0CM", "STLFSI4", "DFF"):
+        assert not st[f"fred:{sid}"].warnings and out.loc[nxt, sid] == 9.0
