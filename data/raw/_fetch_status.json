@@ -1,6 +1,6 @@
 {
  "cboe_indices": {
-  "checked_at": "2026-12-02T21:02:11.968386+00:00",
+  "checked_at": "2026-12-02T22:02:22.847257+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "cboe_indices",
@@ -12,7 +12,7 @@
   "warnings": []
  },
  "cboe_putcall": {
-  "checked_at": "2026-12-02T21:02:11.968439+00:00",
+  "checked_at": "2026-12-02T22:02:22.847302+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "cboe_putcall",
@@ -24,7 +24,7 @@
   "warnings": []
  },
  "cfe_vx": {
-  "checked_at": "2026-12-02T21:02:11.968426+00:00",
+  "checked_at": "2026-12-02T22:02:22.847291+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "cfe_vx",
@@ -36,7 +36,7 @@
   "warnings": []
  },
  "fred:BAA10Y": {
-  "checked_at": "2026-12-02T21:02:11.968985+00:00",
+  "checked_at": "2026-12-02T22:02:22.847804+00:00",
   "last_date": "2026-11-27",
   "message": "",
   "name": "fred:BAA10Y",
@@ -48,7 +48,7 @@
   "warnings": []
  },
  "fred:BAMLC0A0CM": {
-  "checked_at": "2026-12-02T21:02:11.968976+00:00",
+  "checked_at": "2026-12-02T22:02:22.847796+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "fred:BAMLC0A0CM",
@@ -60,7 +60,7 @@
   "warnings": []
  },
  "fred:BAMLH0A0HYM2": {
-  "checked_at": "2026-12-02T21:02:11.968967+00:00",
+  "checked_at": "2026-12-02T22:02:22.847789+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "fred:BAMLH0A0HYM2",
@@ -72,19 +72,19 @@
   "warnings": []
  },
  "fred:DFF": {
-  "checked_at": "2026-12-02T21:02:11.969010+00:00",
-  "last_date": "2026-11-30",
+  "checked_at": "2026-12-02T22:02:22.847824+00:00",
+  "last_date": "2026-12-01",
   "message": "",
   "name": "fred:DFF",
   "ok": true,
   "reconciled_days": 0,
   "required": false,
   "revisions": [],
-  "rows": 26451,
+  "rows": 26452,
   "warnings": []
  },
  "fred:NFCI": {
-  "checked_at": "2026-12-02T21:02:11.968993+00:00",
+  "checked_at": "2026-12-02T22:02:22.847810+00:00",
   "last_date": "2026-11-27",
   "message": "",
   "name": "fred:NFCI",
@@ -96,7 +96,7 @@
   "warnings": []
  },
  "fred:STLFSI4": {
-  "checked_at": "2026-12-02T21:02:11.969001+00:00",
+  "checked_at": "2026-12-02T22:02:22.847817+00:00",
   "last_date": "2026-11-27",
   "message": "",
   "name": "fred:STLFSI4",
@@ -120,7 +120,7 @@
   "warnings": []
  },
  "treasury_curve": {
-  "checked_at": "2026-12-02T21:02:11.968449+00:00",
+  "checked_at": "2026-12-02T22:02:22.847309+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "treasury_curve",
@@ -132,7 +132,7 @@
   "warnings": []
  },
  "unrate": {
-  "checked_at": "2026-12-02T21:02:11.969019+00:00",
+  "checked_at": "2026-12-02T22:02:22.847831+00:00",
   "last_date": "2026-10-01",
   "message": "",
   "name": "unrate",
@@ -146,7 +146,7 @@
   ]
  },
  "yahoo:AGG": {
-  "checked_at": "2026-12-02T21:02:11.968552+00:00",
+  "checked_at": "2026-12-02T22:02:22.847455+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:AGG",
@@ -158,7 +158,7 @@
   "warnings": []
  },
  "yahoo:BIL": {
-  "checked_at": "2026-12-02T21:02:11.968570+00:00",
+  "checked_at": "2026-12-02T22:02:22.847470+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:BIL",
@@ -170,7 +170,7 @@
   "warnings": []
  },
  "yahoo:DBC": {
-  "checked_at": "2026-12-02T21:02:11.968791+00:00",
+  "checked_at": "2026-12-02T22:02:22.847650+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:DBC",
@@ -182,7 +182,7 @@
   "warnings": []
  },
  "yahoo:EEM": {
-  "checked_at": "2026-12-02T21:02:11.968756+00:00",
+  "checked_at": "2026-12-02T22:02:22.847623+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:EEM",
@@ -194,7 +194,7 @@
   "warnings": []
  },
  "yahoo:EFA": {
-  "checked_at": "2026-12-02T21:02:11.968747+00:00",
+  "checked_at": "2026-12-02T22:02:22.847616+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:EFA",
@@ -206,7 +206,7 @@
   "warnings": []
  },
  "yahoo:FSUTX": {
-  "checked_at": "2026-12-02T21:02:11.968632+00:00",
+  "checked_at": "2026-12-02T22:02:22.847527+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:FSUTX",
@@ -218,7 +218,7 @@
   "warnings": []
  },
  "yahoo:GC=F": {
-  "checked_at": "2026-12-02T21:02:11.968641+00:00",
+  "checked_at": "2026-12-02T22:02:22.847534+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:GC=F",
@@ -230,7 +230,7 @@
   "warnings": []
  },
  "yahoo:GLD": {
-  "checked_at": "2026-12-02T21:02:11.968579+00:00",
+  "checked_at": "2026-12-02T22:02:22.847478+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:GLD",
@@ -242,7 +242,7 @@
   "warnings": []
  },
  "yahoo:HYG": {
-  "checked_at": "2026-12-02T21:02:11.968650+00:00",
+  "checked_at": "2026-12-02T22:02:22.847541+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:HYG",
@@ -254,7 +254,7 @@
   "warnings": []
  },
  "yahoo:IEF": {
-  "checked_at": "2026-12-02T21:02:11.968533+00:00",
+  "checked_at": "2026-12-02T22:02:22.847441+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:IEF",
@@ -266,7 +266,7 @@
   "warnings": []
  },
  "yahoo:IEI": {
-  "checked_at": "2026-12-02T21:02:11.968808+00:00",
+  "checked_at": "2026-12-02T22:02:22.847664+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:IEI",
@@ -278,7 +278,7 @@
   "warnings": []
  },
  "yahoo:LQD": {
-  "checked_at": "2026-12-02T21:02:11.968659+00:00",
+  "checked_at": "2026-12-02T22:02:22.847548+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:LQD",
@@ -290,7 +290,7 @@
   "warnings": []
  },
  "yahoo:MTUM": {
-  "checked_at": "2026-12-02T21:02:11.968703+00:00",
+  "checked_at": "2026-12-02T22:02:22.847582+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:MTUM",
@@ -302,7 +302,7 @@
   "warnings": []
  },
  "yahoo:QLD": {
-  "checked_at": "2026-12-02T21:02:11.968738+00:00",
+  "checked_at": "2026-12-02T22:02:22.847609+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:QLD",
@@ -314,7 +314,7 @@
   "warnings": []
  },
  "yahoo:QQQ": {
-  "checked_at": "2026-12-02T21:02:11.968730+00:00",
+  "checked_at": "2026-12-02T22:02:22.847602+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:QQQ",
@@ -326,7 +326,7 @@
   "warnings": []
  },
  "yahoo:QUAL": {
-  "checked_at": "2026-12-02T21:02:11.968694+00:00",
+  "checked_at": "2026-12-02T22:02:22.847575+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:QUAL",
@@ -338,7 +338,7 @@
   "warnings": []
  },
  "yahoo:SGOV": {
-  "checked_at": "2026-12-02T21:02:11.968835+00:00",
+  "checked_at": "2026-12-02T22:02:22.847683+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SGOV",
@@ -350,7 +350,7 @@
   "warnings": []
  },
  "yahoo:SHY": {
-  "checked_at": "2026-12-02T21:02:11.968561+00:00",
+  "checked_at": "2026-12-02T22:02:22.847463+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SHY",
@@ -362,7 +362,7 @@
   "warnings": []
  },
  "yahoo:SPHB": {
-  "checked_at": "2026-12-02T21:02:11.968720+00:00",
+  "checked_at": "2026-12-02T22:02:22.847596+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SPHB",
@@ -374,7 +374,7 @@
   "warnings": []
  },
  "yahoo:SPLV": {
-  "checked_at": "2026-12-02T21:02:11.968677+00:00",
+  "checked_at": "2026-12-02T22:02:22.847562+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SPLV",
@@ -386,7 +386,7 @@
   "warnings": []
  },
  "yahoo:SPY": {
-  "checked_at": "2026-12-02T21:02:11.968477+00:00",
+  "checked_at": "2026-12-02T22:02:22.847332+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SPY",
@@ -398,7 +398,7 @@
   "warnings": []
  },
  "yahoo:SSO": {
-  "checked_at": "2026-12-02T21:02:11.968487+00:00",
+  "checked_at": "2026-12-02T22:02:22.847340+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:SSO",
@@ -410,7 +410,7 @@
   "warnings": []
  },
  "yahoo:TIP": {
-  "checked_at": "2026-12-02T21:02:11.968827+00:00",
+  "checked_at": "2026-12-02T22:02:22.847677+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:TIP",
@@ -422,7 +422,7 @@
   "warnings": []
  },
  "yahoo:TLH": {
-  "checked_at": "2026-12-02T21:02:11.968818+00:00",
+  "checked_at": "2026-12-02T22:02:22.847670+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:TLH",
@@ -434,7 +434,7 @@
   "warnings": []
  },
  "yahoo:TLT": {
-  "checked_at": "2026-12-02T21:02:11.968543+00:00",
+  "checked_at": "2026-12-02T22:02:22.847448+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:TLT",
@@ -446,7 +446,7 @@
   "warnings": []
  },
  "yahoo:UPRO": {
-  "checked_at": "2026-12-02T21:02:11.968496+00:00",
+  "checked_at": "2026-12-02T22:02:22.847348+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:UPRO",
@@ -458,7 +458,7 @@
   "warnings": []
  },
  "yahoo:URTH": {
-  "checked_at": "2026-12-02T21:02:11.968504+00:00",
+  "checked_at": "2026-12-02T22:02:22.847413+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:URTH",
@@ -470,7 +470,7 @@
   "warnings": []
  },
  "yahoo:USFR": {
-  "checked_at": "2026-12-02T21:02:11.968845+00:00",
+  "checked_at": "2026-12-02T22:02:22.847690+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:USFR",
@@ -482,7 +482,7 @@
   "warnings": []
  },
  "yahoo:USMV": {
-  "checked_at": "2026-12-02T21:02:11.968686+00:00",
+  "checked_at": "2026-12-02T22:02:22.847569+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:USMV",
@@ -494,7 +494,7 @@
   "warnings": []
  },
  "yahoo:UUP": {
-  "checked_at": "2026-12-02T21:02:11.968800+00:00",
+  "checked_at": "2026-12-02T22:02:22.847657+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:UUP",
@@ -506,7 +506,7 @@
   "warnings": []
  },
  "yahoo:VBMFX": {
-  "checked_at": "2026-12-02T21:02:11.968614+00:00",
+  "checked_at": "2026-12-02T22:02:22.847507+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VBMFX",
@@ -518,7 +518,7 @@
   "warnings": []
  },
  "yahoo:VEIEX": {
-  "checked_at": "2026-12-02T21:02:11.968765+00:00",
+  "checked_at": "2026-12-02T22:02:22.847630+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VEIEX",
@@ -530,7 +530,7 @@
   "warnings": []
  },
  "yahoo:VFISX": {
-  "checked_at": "2026-12-02T21:02:11.968623+00:00",
+  "checked_at": "2026-12-02T22:02:22.847519+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VFISX",
@@ -542,7 +542,7 @@
   "warnings": []
  },
  "yahoo:VFITX": {
-  "checked_at": "2026-12-02T21:02:11.968596+00:00",
+  "checked_at": "2026-12-02T22:02:22.847492+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VFITX",
@@ -554,7 +554,7 @@
   "warnings": []
  },
  "yahoo:VGSIX": {
-  "checked_at": "2026-12-02T21:02:11.968782+00:00",
+  "checked_at": "2026-12-02T22:02:22.847644+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VGSIX",
@@ -566,7 +566,7 @@
   "warnings": []
  },
  "yahoo:VLUE": {
-  "checked_at": "2026-12-02T21:02:11.968712+00:00",
+  "checked_at": "2026-12-02T22:02:22.847589+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VLUE",
@@ -578,7 +578,7 @@
   "warnings": []
  },
  "yahoo:VNQ": {
-  "checked_at": "2026-12-02T21:02:11.968773+00:00",
+  "checked_at": "2026-12-02T22:02:22.847637+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VNQ",
@@ -590,7 +590,7 @@
   "warnings": []
  },
  "yahoo:VUSTX": {
-  "checked_at": "2026-12-02T21:02:11.968605+00:00",
+  "checked_at": "2026-12-02T22:02:22.847499+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VUSTX",
@@ -602,7 +602,7 @@
   "warnings": []
  },
  "yahoo:VWEHX": {
-  "checked_at": "2026-12-02T21:02:11.968668+00:00",
+  "checked_at": "2026-12-02T22:02:22.847555+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:VWEHX",
@@ -614,7 +614,7 @@
   "warnings": []
  },
  "yahoo:XLB": {
-  "checked_at": "2026-12-02T21:02:11.968854+00:00",
+  "checked_at": "2026-12-02T22:02:22.847697+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLB",
@@ -626,7 +626,7 @@
   "warnings": []
  },
  "yahoo:XLE": {
-  "checked_at": "2026-12-02T21:02:11.968863+00:00",
+  "checked_at": "2026-12-02T22:02:22.847704+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLE",
@@ -638,7 +638,7 @@
   "warnings": []
  },
  "yahoo:XLF": {
-  "checked_at": "2026-12-02T21:02:11.968872+00:00",
+  "checked_at": "2026-12-02T22:02:22.847711+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLF",
@@ -650,7 +650,7 @@
   "warnings": []
  },
  "yahoo:XLI": {
-  "checked_at": "2026-12-02T21:02:11.968881+00:00",
+  "checked_at": "2026-12-02T22:02:22.847718+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLI",
@@ -662,7 +662,7 @@
   "warnings": []
  },
  "yahoo:XLK": {
-  "checked_at": "2026-12-02T21:02:11.968889+00:00",
+  "checked_at": "2026-12-02T22:02:22.847725+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLK",
@@ -674,7 +674,7 @@
   "warnings": []
  },
  "yahoo:XLP": {
-  "checked_at": "2026-12-02T21:02:11.968898+00:00",
+  "checked_at": "2026-12-02T22:02:22.847732+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLP",
@@ -686,7 +686,7 @@
   "warnings": []
  },
  "yahoo:XLU": {
-  "checked_at": "2026-12-02T21:02:11.968588+00:00",
+  "checked_at": "2026-12-02T22:02:22.847485+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLU",
@@ -698,7 +698,7 @@
   "warnings": []
  },
  "yahoo:XLV": {
-  "checked_at": "2026-12-02T21:02:11.968906+00:00",
+  "checked_at": "2026-12-02T22:02:22.847738+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLV",
@@ -710,7 +710,7 @@
   "warnings": []
  },
  "yahoo:XLY": {
-  "checked_at": "2026-12-02T21:02:11.968915+00:00",
+  "checked_at": "2026-12-02T22:02:22.847745+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:XLY",
@@ -722,7 +722,7 @@
   "warnings": []
  },
  "yahoo:^990100-USD-STRD": {
-  "checked_at": "2026-12-02T21:02:11.968522+00:00",
+  "checked_at": "2026-12-02T22:02:22.847432+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^990100-USD-STRD",
@@ -743,7 +743,7 @@
   ]
  },
  "yahoo:^GSPC": {
-  "checked_at": "2026-12-02T21:02:11.968459+00:00",
+  "checked_at": "2026-12-02T22:02:22.847317+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^GSPC",
@@ -755,7 +755,7 @@
   "warnings": []
  },
  "yahoo:^IRX": {
-  "checked_at": "2026-12-02T21:02:11.968958+00:00",
+  "checked_at": "2026-12-02T22:02:22.847781+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^IRX",
@@ -767,7 +767,7 @@
   "warnings": []
  },
  "yahoo:^MOVE": {
-  "checked_at": "2026-12-02T21:02:11.968942+00:00",
+  "checked_at": "2026-12-02T22:02:22.847766+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^MOVE",
@@ -779,7 +779,7 @@
   "warnings": []
  },
  "yahoo:^SP500TR": {
-  "checked_at": "2026-12-02T21:02:11.968468+00:00",
+  "checked_at": "2026-12-02T22:02:22.847325+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^SP500TR",
@@ -791,7 +791,7 @@
   "warnings": []
  },
  "yahoo:^VIX3M": {
-  "checked_at": "2026-12-02T21:02:11.968924+00:00",
+  "checked_at": "2026-12-02T22:02:22.847753+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^VIX3M",
@@ -803,7 +803,7 @@
   "warnings": []
  },
  "yahoo:^VOLI": {
-  "checked_at": "2026-12-02T21:02:11.968950+00:00",
+  "checked_at": "2026-12-02T22:02:22.847774+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^VOLI",
@@ -815,7 +815,7 @@
   "warnings": []
  },
  "yahoo:^VVIX": {
-  "checked_at": "2026-12-02T21:02:11.968933+00:00",
+  "checked_at": "2026-12-02T22:02:22.847760+00:00",
   "last_date": "2026-12-01",
   "message": "",
   "name": "yahoo:^VVIX",
