@@ -1,8 +1,8 @@
 {
  "profile": "Growth (default parameters)",
- "date": "2026-12-16",
- "score": 14.6,
- "composite": 14.6,
+ "date": "2026-12-17",
+ "score": 16.7,
+ "composite": 20.9,
  "regime": "Neutral",
  "regime_since": "2026-11-27",
  "allocation": {
@@ -13,57 +13,57 @@
   {
    "id": "vix",
    "label": "VIX level",
-   "raw": 23.77,
-   "score": 8.9
+   "raw": 20.38,
+   "score": 18.4
   },
   {
    "id": "vix_term",
    "label": "VIX / VIX3M (term structure)",
-   "raw": 0.9698,
-   "score": 14.6
+   "raw": 0.9259,
+   "score": 28.1
   },
   {
    "id": "vx_slope",
    "label": "VIX futures slope (CM30 / CM60)",
-   "raw": 1.0029,
-   "score": 15.7
+   "raw": 0.9731,
+   "score": 30.4
   },
   {
    "id": "vvix",
    "label": "VVIX (vol of vol)",
-   "raw": 99.89,
-   "score": 35.6
+   "raw": 92.99,
+   "score": 59.9
   },
   {
    "id": "skew",
    "label": "Cboe SKEW",
-   "raw": 139.52,
-   "score": 81.1
+   "raw": 141.01,
+   "score": 74.5
   },
   {
    "id": "pc_equity",
    "label": "Equity put/call ratio (10d avg)",
-   "raw": 0.617,
-   "score": 36.2
+   "raw": 0.628,
+   "score": 29.6
   },
   {
    "id": "vrp",
    "label": "Variance risk premium (VIX − realised)",
-   "raw": -3.6445,
-   "score": 6.3
+   "raw": -9.3322,
+   "score": 3.4
   },
   {
    "id": "credit_etf",
    "label": "Credit: HY vs Treasuries (3m relative return)",
-   "raw": -3.9016,
-   "score": 2.2
+   "raw": -3.2403,
+   "score": 3.8
   },
   {
    "id": "trend",
    "label": "S&P 500 vs 200-day average",
-   "raw": -5.4417,
-   "score": 2.1
+   "raw": -2.4463,
+   "score": 4.3
   }
  ],
- "generated_at": "2026-12-18T03:02:37Z"
+ "generated_at": "2026-12-18T04:02:22Z"
 }
