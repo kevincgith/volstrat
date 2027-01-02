@@ -148,3 +148,29 @@ def test_fred_bad_download_keeps_that_series_only(tmp_path, monkeypatch):
         assert (out.loc[stored.index, sid] == stored[sid]).all()
     for sid in ("BAMLH0A0HYM2", "BAMLC0A0CM", "STLFSI4", "DFF"):
         assert not st[f"fred:{sid}"].warnings and out.loc[nxt, sid] == 9.0
+
+
+def test_treasury_new_year_file_may_be_missing_for_a_few_days(tmp_path, monkeypatch):
+    # the 2027 file does not exist until the first 2027 rates are published
+    import pytest
+
+    from volstrat_pipeline.http import FetchError
+    from volstrat_pipeline.storage import read_cache
+
+    y2026 = 'Date,"3 Mo","2 Yr","10 Yr"\n12/30/2026,4.46,4.83,5.06\n12/31/2026,4.46,4.98,5.21\n'
+
+    def fake_get(url, *, timeout=45, missing_ok=()):
+        if url.endswith("-2026.csv"):
+            return type("R", (), {"text": y2026})()
+        if 404 in missing_ok:
+            return None
+        raise FetchError(f"{url}: HTTP 404")
+
+    monkeypatch.setattr(treasury, "get", fake_get)
+    monkeypatch.setattr(treasury, "FIRST_YEAR", 2026)
+    st = treasury.update(tmp_path, cutoff=pd.Timestamp("2027-01-01"))
+    assert st.ok and st.last_date == "2026-12-31" and "no 2027 file yet" in st.warnings[0]
+    assert read_cache(tmp_path / treasury.CACHE).loc["2026-12-31", "y10y"] == 5.21
+    # past the first days of January a missing file is a failure again
+    with pytest.raises(FetchError):
+        treasury.update(tmp_path, cutoff=pd.Timestamp("2027-01-20"))
